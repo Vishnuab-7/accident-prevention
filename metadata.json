@@ -1,0 +1,7 @@
+{
+  "name": " SafeGuard AI - Accident Prevention System",
+  "description": "An advanced AI-powered dashboard for real-time accident prevention, featuring ensemble ML risk prediction, hotspot clustering, and computer vision hazard detection.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
